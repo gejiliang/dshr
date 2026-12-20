@@ -228,4 +228,4 @@ job, and dsh already exposes orchestration as model tools (`subagent`, `workflow
 
 ## License
 
-Apache-2.0. dsh itself is MIT.
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License. dsh itself is MIT.
